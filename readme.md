@@ -1,64 +1,48 @@
 # Hi, I'm Guillermo
 
-Data Scientist and AI Engineer. I build AI agents, chatbots, automations, and web products.
+AI Engineer and Data Scientist. I build LLM agents, ML systems and the products around them.
 
-I currently work as an AI Engineer, and in my free time I create smart tools that help me with my job and my hobbies.
+- **Now:** building multi-agent and RAG systems on AWS Bedrock at SoftServe.
+- **Research:** PhD candidate in Engineering.
+- **Studio:** I run [Andesprit](https://github.com/Andesprit), where I ship open-source tools and apps.
 
-## End-To-End Products
+[Portfolio](https://lguillermoangaritag.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/guillermo-angarita) · [CV](https://lguillermoangaritag.github.io/portfolio/CV.pdf)
 
-These are products I've made to help people with their daily job and hobbies.
+## Open-source AI and ML
 
-| Name | Description | Topics |
+| Project | What it does | Stack |
 | --- | --- | --- |
-| <a href="https://dictaria.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/dictaria.webp" width="200" alt="Concept illustration of a meeting conversation becoming a transcript and coaching suggestions. Not a product screenshot."></a><br>[Dictaria](https://dictaria.andesprit.com/) | Meeting Coach, live transcription and notes, with web access and official desktop downloads. Private source. Web; macOS 15+ Apple Silicon · stable; Windows x64 · preview. [Desktop downloads](https://github.com/Andesprit/Dictaria-Desktop/releases/latest). | `Classification`, `NLP`, `Speech Processing`, `Frontend`, `Backend` |
-| <a href="https://smart-nutrition.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/smart-nutrition.webp" width="200" alt="Concept illustration of comparing food labels for protein, sugar and fiber. Not a product screenshot."></a><br>[Smart Nutrition](https://smart-nutrition.andesprit.com/) | Explore food-label analysis and comparisons for nutritional choices. Private source. | `Computer Vision`, `NLP`, `Frontend`, `Backend` |
-| <a href="https://study-buddy.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/study-buddy.webp" width="200" alt="Concept illustration of study material becoming practice questions and review sessions. Not a product screenshot."></a><br>[Study Buddy](https://study-buddy.andesprit.com/) | Turn study material into questions and review sessions. Private source. | `NLP`, `Frontend`, `Backend` |
-| <a href="https://book-advisor.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/book-advisor.webp" width="200" alt="Concept illustration of a bookshelf photo and reading preferences becoming book suggestions. Not a product screenshot."></a><br>[book-advisor](https://book-advisor.andesprit.com/) | Explore book suggestions from a shelf photo and your reading preferences. Private source. | `Computer Vision`, `NLP`, `Recommendation Systems` |
-| <a href="https://fair-split.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/fairsplit.webp" width="200" alt="Concept illustration of income-based contributions to shared expenses. Not a product screenshot."></a><br>[FairSplit](https://fair-split.andesprit.com/) | Calculate shared expenses in proportion to income. Private source. | `Frontend`, `Backend`, `Data Processing` |
-| <a href="https://dayconductor.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/day-conductor.webp" width="200" alt="Concept illustration of connecting goals, routines and today’s plan. Not a product screenshot."></a><br>[Day Conductor](https://dayconductor.andesprit.com/) | Connect goals, routines and daily plans in a planning workspace. Private source. | `Frontend`, `Backend`, `Offline Sync` |
-| <a href="https://smart-pomodoro.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/smart-pomodoro.webp" width="200" alt="Concept illustration of alternating focus sessions and breaks. Not a product screenshot."></a><br>[Smart Pomodoro](https://smart-pomodoro.andesprit.com/) | A focus timer with work sessions and adaptive breaks. Private source. | `Frontend`, `Backend`, `State Management` |
-| <a href="https://chord-changes.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/chord-changes.webp" width="200" alt="Concept illustration of manually tracking guitar chord-transition practice. Not a product screenshot."></a><br>[Chord Changes](https://chord-changes.andesprit.com/) | Track guitar chord-transition practice manually. Private source. | `Frontend`, `Backend`, `Data Visualization` |
-| <a href="https://webeditor.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/web-editor.webp" width="200" alt="Concept illustration of recording, editing a video timeline and exporting a video file. Not the application&#39;s actual interface."></a><br>[Web Editor](https://webeditor.andesprit.com/) | Record your screen, camera or both, cut and frame the take, then export video or audio in the browser. Private source. Chrome, Edge and other Chromium browsers. The public editor provides manual editing. Separate agent-driven editing workflows are documented in the project repository. | `Frontend`, `Backend`, `Video Processing`, `Media Capture` |
+| [Flow Atelier](https://github.com/Andesprit/flow-atelier) | Async engine for reproducible agent workflows, with human review gates. Apache-2.0. | Python, agents |
+| [AnnoLabel](https://annolabel.andesprit.com/) | Validate and review image annotations, export to COCO. MIT, [on PyPI](https://pypi.org/project/annolabel/). | Python, computer vision |
+| [On-Premise Deep Researcher](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher) | Planner, researcher and writer agents with FastAPI, MCP tools and Postgres. | Python, pydantic-ai, MCP |
+| [Quire Writer](https://quire-writer.andesprit.com/) | Desktop writing app for Typst, LaTeX, Quarto and Markdown. Every agent edit waits for review. GPL-3.0. | TypeScript, agents |
+| [Simple Backtest](https://github.com/Andesprit/simple-backtest) | Framework for simulating and comparing trading strategies. MIT. | Python, time series |
+| [Audio Whisperer](https://audio-whisperer.andesprit.com/) | Browser-local text-to-speech narration. GPL-3.0. | Speech, frontend |
+| [orangepi-dog-potty](https://github.com/LGuillermoAngaritaG/orangepi-dog-potty) | Edge computer vision on an Orange Pi 5 NPU with Frigate and Home Assistant. MIT. | Python, edge CV |
 
-## Games
+## Research, talks and writing
 
-Games I build, with current project pages and downloads.
-
-| Name | Description | Topics |
+| Title | Type | Topics |
 | --- | --- | --- |
-| <a href="https://jetbreak.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/jetbreak.webp" width="200" alt="Concept illustration of a 2D jetpack shooter in a jungle-ruins setting. Not a product screenshot."></a><br>[JETBREAK](https://jetbreak.andesprit.com/) | A multiplayer action game in early playtesting, with public desktop downloads. Private source. Mac · tested locally by the project; Windows · wider playtesting needed. [Desktop downloads](https://github.com/Andesprit/jetbreak-releases/releases/latest). | `Game Development`, `Multiplayer`, `Networking` |
+| [Building Deep Research Agents with Nvidia GPUs](https://career.softserveinc.com/apply/ai-week/) | AI Week talk, 25 Sep 2025 | Agents, GPUs |
+| [Improve Asset Management with LLM Evaluation Pipelines](https://info.softserveinc.com/summarization-tasks-for-llm-white-paper) | SoftServe white paper, 2025 | LLM evaluation |
+| Agentic AI in Databricks | Lecture, EIA University | Databricks, LLMs |
+| [Vortex Rope Characterization Using Images](https://ojs.unipamplona.edu.co/index.php/rcta/article/view/158) | Journal paper | Computer vision, fluid mechanics |
+| Pumps Working as Turbines | Literature review | Hydraulic engineering |
 
-## Open-Source Products and Public Tools
+## Products
 
-Open-source products carry a verified license. Other public repositories are labeled with their source availability.
+Apps I build and run under Andesprit. Source is private. Each link opens the live app.
 
-| Name | Description | Topics |
-| --- | --- | --- |
-| <a href="https://github.com/Andesprit/flow-atelier"><img src="https://andesprit.com/assets/flow-atelier.webp" width="200" alt="Connected brass workflow stations branching through a human-operated approval gate in an emerald atelier. Illustration, not a product screenshot."></a><br>[Flow Atelier](https://github.com/Andesprit/flow-atelier) | Compose agent and tool tasks into reproducible workflows, with review and human input along the way. Open source · Apache-2.0. macOS Apple Silicon · Linux · Windows. | `Agents`, `Workflow Automation`, `Developer Tools` |
-| <a href="https://quire-writer.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/quire-writer.webp" width="200" alt="Concept illustration of writing documents in Typst, LaTeX, Quarto and Markdown. Not a product screenshot."></a><br>[Quire Writer](https://quire-writer.andesprit.com/) | Write in Typst, LaTeX, Quarto or Markdown with your choice of AI agent, and review every agent edit. Open source · GPL-3.0-or-later. macOS Apple Silicon · primary; Linux · experimental; Windows · experimental support. [Desktop downloads](https://github.com/Andesprit/quire-writer/releases/latest). [Visit website](https://quire-writer.andesprit.com/). [Public source](https://github.com/Andesprit/quire-writer). [License](https://github.com/Andesprit/quire-writer/blob/main/LICENSE). | `Agents`, `Frontend`, `Document Processing` |
-| <a href="https://annolabel.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/annolabel.webp" width="200" alt="Concept illustration of reviewing bounding boxes and polygons before COCO export. Not a product screenshot."></a><br>[AnnoLabel](https://annolabel.andesprit.com/) | Validate and visually review agent-supplied image annotations, then export labels, boxes and polygons as COCO. Open source · MIT. Python 3.11–3.14 · macOS, Linux, Windows. [View website & docs](https://annolabel.andesprit.com/). [Public source](https://github.com/Andesprit/annolabel). [PyPI package](https://pypi.org/project/annolabel/). [License](https://github.com/Andesprit/annolabel/blob/main/LICENSE). | `Computer Vision`, `Data Annotation`, `Developer Tools` |
-| <a href="https://audio-whisperer.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/audio-whisperer.webp" width="200" alt="Concept illustration of turning text into speech in a browser. Not a product screenshot."></a><br>[Audio Whisperer](https://audio-whisperer.andesprit.com/) | A browser-local text-to-speech narration project. Open source · GPL-3.0. Open the hosted app, or view the source and setup instructions. [Open app](https://audio-whisperer.andesprit.com/). [Public source](https://github.com/Andesprit/audio-whisperer). [License](https://github.com/Andesprit/audio-whisperer/blob/main/LICENSE). | `Speech Processing`, `NLP`, `Frontend` |
-| <a href="https://github.com/Andesprit/simple-backtest"><img src="https://andesprit.com/assets/illustrations/simple-backtest.webp" width="200" alt="Concept illustration of historical data and strategies feeding a simulation. Not a product screenshot."></a><br>[Simple Backtest](https://github.com/Andesprit/simple-backtest) | A framework for simulating and comparing trading strategies. Simulation only; no live trading. Open source · MIT. | `Classification`, `Time Series`, `Optimization`, `Simulation` |
-| <a href="https://open-portfolio.andesprit.com/"><img src="https://andesprit.com/assets/illustrations/open-portfolio.webp" width="200" alt="Concept illustration of YAML and Markdown becoming a portfolio website. Not a product screenshot."></a><br>[Open Portfolio](https://open-portfolio.andesprit.com/) | A SvelteKit portfolio template configured with YAML and Markdown. Open source · MIT. A reusable template; Guillermo’s portfolio is a separate deployed instance. [View demo](https://open-portfolio-demo.andesprit.com/). [Public source](https://github.com/Andesprit/open-portfolio). [License](https://github.com/Andesprit/open-portfolio/blob/main/LICENSE). | `Frontend`, `Developer Tools`, `Static Site Generation` |
+- [Dictaria](https://dictaria.andesprit.com/): meeting coach with live transcription and notes. Web, macOS, Windows preview.
+- [Smart Nutrition](https://smart-nutrition.andesprit.com/): food-label analysis and comparisons.
+- [Study Buddy](https://study-buddy.andesprit.com/): turns study material into practice questions.
+- [Book Advisor](https://book-advisor.andesprit.com/): book suggestions from a shelf photo.
+- [Web Editor](https://webeditor.andesprit.com/): record, cut and export video in the browser.
+- [JETBREAK](https://jetbreak.andesprit.com/): multiplayer 2D action game in playtesting.
+- More on the [portfolio](https://lguillermoangaritag.github.io/portfolio/): FairSplit, Day Conductor, Smart Pomodoro, Chord Changes.
 
-## Toy Projects
+## Experiments
 
-Most of my projects begin here. I build a proof of concept around an interesting idea and, when the results are promising, develop it into an open- or closed-source product.
-
-| Name | Description | Topics |
-| --- | --- | --- |
-| <a href="https://github.com/LGuillermoAngaritaG/claude-plugins"><img src="https://andesprit.com/assets/illustrations/guille-plugins.webp" width="200" alt="Concept illustration of Claude Code tools for status, diagrams, Python and everyday development. Not a product screenshot."></a><br>[guille-plugins](https://github.com/LGuillermoAngaritaG/claude-plugins) | Claude Code plugins for status, Python workflows, diagrams, plain-English rewrites, AI-writing style checks and Colab-based media generation. Public source · license unspecified. The claudish-to-english plugin is by Mike Gvozdev (MIT). Other plugin licenses must be checked individually. | `Agents`, `Developer Tools`, `Workflow Automation` |
-| <a href="https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher"><img src="https://andesprit.com/assets/illustrations/self-hosted-research.webp" width="200" alt="Concept illustration of a self-hosted research setup combining search, AI models and a report. Not a product screenshot."></a><br>[Self-hosted Research Prototype](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher) | A self-hosted research prototype whose documented defaults use external models and search. Public source · license unspecified. | `Agents`, `NLP`, `Backend`, `Tool Integration` |
-| <a href="https://github.com/LGuillermoAngaritaG/scraping_listings"><img src="https://andesprit.com/assets/illustrations/scraping-pipeline.webp" width="200" alt="Concept illustration of a YAML workflow collecting and structuring a dataset. Not a product screenshot."></a><br>[Scraping Pipeline](https://github.com/LGuillermoAngaritaG/scraping_listings) | Configure Scrapy and Playwright property-listing scrapers with YAML. Academic and educational scope. Public source · license unspecified. The README and license scope need reconciliation before asserting an unrestricted MIT grant. | `Web Scraping`, `Data Engineering`, `Browser Automation` |
-| <a href="https://github.com/LGuillermoAngaritaG/scraping_properties"><img src="https://andesprit.com/assets/illustrations/scraping-properties.webp" width="200" alt="Concept illustration of extracting property listings into structured data. Not a product screenshot."></a><br>[Property Scraping Demo](https://github.com/LGuillermoAngaritaG/scraping_properties) | A smaller property-scraping experiment. Public source · license unspecified. | `Web Scraping`, `Data Engineering` |
-
-## Publications and Lectures
-
-This section contains the code, datasets, and supporting materials for selected publications and lectures.
-
-| Name                                      | Description                                                                                                                         | Topics                                                        |
-| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Agentic AI in Databricks                  | A lecture presented at EIA University introducing AI agents and explaining how to build and use them in the Databricks environment. | `Agentic AI`, `Databricks`, `LLMs`, `Education`               |
-| Pumps Working as Turbines                 | Code and results from a literature review examining the use of pumps operating as turbines.                                         | `Literature Review`, `Hydraulic Engineering`, `Data Analysis` |
-| [Vortex Rope Characterization Using Images](https://ojs.unipamplona.edu.co/index.php/rcta/article/view/158) | Code and research materials for characterizing vortex ropes through image-based analysis.                                           | `Computer Vision`, `Image Processing`, `Fluid Mechanics`      |
-| [Building Deep Research Agents with Nvidia GPUs](https://career.softserveinc.com/apply/ai-week/) | AI Week talk, 25 September 2025. | `AI Agents`, `Research Automation`, `Nvidia GPUs` |
+- [claude-plugins](https://github.com/LGuillermoAngaritaG/claude-plugins): Claude Code plugins for Python workflows, diagrams and writing checks.
+- [scraping_listings](https://github.com/LGuillermoAngaritaG/scraping_listings): YAML-configured Scrapy and Playwright scrapers.
