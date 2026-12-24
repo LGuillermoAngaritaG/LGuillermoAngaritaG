@@ -1,16 +1,16 @@
 {
-  "portfolio": "next",
+  "portfolio": "online",
   "la-cuadra": "next",
   "simple-backtest": "next",
   "quire-writer": "next",
   "annolabel": "next",
   "audio-whisperer": "next",
   "open-portfolio": "next",
-  "self-hosted-research": "next",
-  "web-editor": "next",
-  "fairsplit": "next",
+  "self-hosted-research": "online",
+  "web-editor": "online",
+  "fairsplit": "online",
   "smart-nutrition": "next",
   "study-buddy": "next",
-  "smart-pomodoro": "next",
+  "smart-pomodoro": "online",
   "mi-novena": "next"
 }

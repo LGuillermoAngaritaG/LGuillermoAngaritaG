@@ -10,7 +10,7 @@
 - **Studio:** I run [Andesprit](https://github.com/Andesprit), where I ship open-source tools and apps.
 - **So far:** 6+ years in industry, and 50+ applications with language models for clients.
 
-**[See my portfolio](https://lguillermoangaritag.github.io/portfolio/)** · [CV](https://lguillermoangaritag.github.io/portfolio/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-angarita/) · [Email](mailto:guillermo.angarita.gutierrez@gmail.com)
+**[See my portfolio](https://lguillermoangaritag.github.io/portfolio/)** · [CV](https://lguillermoangaritag.github.io/portfolio/cv/) · [LinkedIn](https://www.linkedin.com/in/guillermo-angarita/) · [Email](mailto:guillermo.angarita.gutierrez@gmail.com)
 
 ## Open-source AI and ML
 
@@ -32,7 +32,7 @@
 
 **[AnnoLabel](https://annolabel.andesprit.com/)** · Validate and review image annotations, then export to COCO. Python, MIT, [on PyPI](https://pypi.org/project/annolabel/).
 
-- **[On-Premise Deep Researcher](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher)** · Planner, researcher and writer agents. FastAPI, pydantic-ai, MCP, Postgres.
+- **[On-Premise Deep Researcher](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher)** · Reports where every sentence shows its source, on your own computer. Python, pydantic-ai.
 - **[Quire Writer](https://quire-writer.andesprit.com/)** · Write in Typst, LaTeX, Quarto or Markdown. Every agent edit waits for your review. TypeScript, GPL-3.0.
 - **[Simple Backtest](https://github.com/Andesprit/simple-backtest)** · Simulate and compare trading strategies. Python, time series, MIT.
 - **[Audio Whisperer](https://audio-whisperer.andesprit.com/)** · Text to speech that runs in your browser. GPL-3.0.
@@ -71,10 +71,10 @@ Apps I build and run under Andesprit. The source is private. Each link opens the
 - [Smart Nutrition](https://smart-nutrition.andesprit.com/): food-label analysis and comparisons
 - [Study Buddy](https://study-buddy.andesprit.com/): study material becomes practice questions
 - [Book Advisor](https://book-advisor.andesprit.com/): book suggestions from a shelf photo
-- [Web Editor](https://webeditor.andesprit.com/): record, cut and export video in the browser
+- [Web Editor](https://webeditor.andesprit.com/): press stop, and a first cut is ready
 - [Day Conductor](https://dayconductor.andesprit.com/): finish a task and a tree grows on your farm
-- [FairSplit](https://fair-split.andesprit.com/): bills shared by income
-- [Smart Pomodoro](https://smart-pomodoro.andesprit.com/): a break that grows with your work
+- [FairSplit](https://fair-split.andesprit.com/): when the water is level, nobody owes anybody
+- [Smart Pomodoro](https://smart-pomodoro.andesprit.com/): time drawn to scale, and a break that grows with your work
 - [JETBREAK](https://jetbreak.andesprit.com/): multiplayer 2D action game, in playtesting
 
 ## Experiments
