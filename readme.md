@@ -1,48 +1,94 @@
-# Hi, I'm Guillermo
-
-AI Engineer and Data Scientist. I build LLM agents, ML systems and the products around them.
+<a href="https://lguillermoangaritag.github.io/portfolio/"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/hello-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/hello-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/hello-narrow-dark.svg">
+  <img src="art/pictures/hello-narrow-light.svg" width="100%" alt="Guillermo Angarita. AI engineer and data scientist. I build LLM agents, ML systems and the products around them.">
+</picture></a>
 
 - **Now:** building multi-agent and RAG systems on AWS Bedrock at SoftServe.
 - **Research:** PhD candidate in Engineering.
 - **Studio:** I run [Andesprit](https://github.com/Andesprit), where I ship open-source tools and apps.
+- **So far:** 6+ years in industry, and 50+ applications with language models for clients.
 
-[Portfolio](https://lguillermoangaritag.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/guillermo-angarita) · [CV](https://lguillermoangaritag.github.io/portfolio/CV.pdf)
+**[See my portfolio](https://lguillermoangaritag.github.io/portfolio/)** · [CV](https://lguillermoangaritag.github.io/portfolio/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-angarita/) · [Email](mailto:guillermo.angarita.gutierrez@gmail.com)
 
 ## Open-source AI and ML
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Flow Atelier](https://github.com/Andesprit/flow-atelier) | Async engine for reproducible agent workflows, with human review gates. Apache-2.0. | Python, agents |
-| [AnnoLabel](https://annolabel.andesprit.com/) | Validate and review image annotations, export to COCO. MIT, [on PyPI](https://pypi.org/project/annolabel/). | Python, computer vision |
-| [On-Premise Deep Researcher](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher) | Planner, researcher and writer agents with FastAPI, MCP tools and Postgres. | Python, pydantic-ai, MCP |
-| [Quire Writer](https://quire-writer.andesprit.com/) | Desktop writing app for Typst, LaTeX, Quarto and Markdown. Every agent edit waits for review. GPL-3.0. | TypeScript, agents |
-| [Simple Backtest](https://github.com/Andesprit/simple-backtest) | Framework for simulating and comparing trading strategies. MIT. | Python, time series |
-| [Audio Whisperer](https://audio-whisperer.andesprit.com/) | Browser-local text-to-speech narration. GPL-3.0. | Speech, frontend |
-| [orangepi-dog-potty](https://github.com/LGuillermoAngaritaG/orangepi-dog-potty) | Edge computer vision on an Orange Pi 5 NPU with Frigate and Home Assistant. MIT. | Python, edge CV |
+<a href="https://github.com/Andesprit/flow-atelier"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/flow-atelier-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/flow-atelier-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/flow-atelier-narrow-dark.svg">
+  <img src="art/pictures/flow-atelier-narrow-light.svg" width="100%" alt="Flow Atelier: Agents run in your order, and wait for your yes. One line splits into three, joins again and stops at a yellow pause sign.">
+</picture></a>
+
+**[Flow Atelier](https://github.com/Andesprit/flow-atelier)** · Async engine for reproducible agent workflows, with human review gates. Python, Apache-2.0.
+
+<a href="https://annolabel.andesprit.com/"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/annolabel-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/annolabel-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/annolabel-narrow-dark.svg">
+  <img src="art/pictures/annolabel-narrow-light.svg" width="100%" alt="AnnoLabel: Your agent labels the photos. You check them. A leaf, a stone and a red berry, each in a numbered box.">
+</picture></a>
+
+**[AnnoLabel](https://annolabel.andesprit.com/)** · Validate and review image annotations, then export to COCO. Python, MIT, [on PyPI](https://pypi.org/project/annolabel/).
+
+- **[On-Premise Deep Researcher](https://github.com/LGuillermoAngaritaG/on_premise_deep_researcher)** · Planner, researcher and writer agents. FastAPI, pydantic-ai, MCP, Postgres.
+- **[Quire Writer](https://quire-writer.andesprit.com/)** · Write in Typst, LaTeX, Quarto or Markdown. Every agent edit waits for your review. TypeScript, GPL-3.0.
+- **[Simple Backtest](https://github.com/Andesprit/simple-backtest)** · Simulate and compare trading strategies. Python, time series, MIT.
+- **[Audio Whisperer](https://audio-whisperer.andesprit.com/)** · Text to speech that runs in your browser. GPL-3.0.
+- **[orangepi-dog-potty](https://github.com/LGuillermoAngaritaG/orangepi-dog-potty)** · Computer vision on an Orange Pi 5 NPU, with Frigate and Home Assistant. Python, MIT.
 
 ## Research, talks and writing
 
-| Title | Type | Topics |
-| --- | --- | --- |
-| [Building Deep Research Agents with Nvidia GPUs](https://career.softserveinc.com/apply/ai-week/) | AI Week talk, 25 Sep 2025 | Agents, GPUs |
-| [Improve Asset Management with LLM Evaluation Pipelines](https://info.softserveinc.com/summarization-tasks-for-llm-white-paper) | SoftServe white paper, 2025 | LLM evaluation |
-| Agentic AI in Databricks | Lecture, EIA University | Databricks, LLMs |
-| [Vortex Rope Characterization Using Images](https://ojs.unipamplona.edu.co/index.php/rcta/article/view/158) | Journal paper | Computer vision, fluid mechanics |
-| Pumps Working as Turbines | Literature review | Hydraulic engineering |
+- [Building Deep Research Agents with Nvidia GPUs](https://career.softserveinc.com/apply/ai-week/): AI Week talk, 25 Sep 2025
+- [Improve Asset Management with LLM Evaluation Pipelines](https://info.softserveinc.com/summarization-tasks-for-llm-white-paper): SoftServe white paper, 2025
+- Agentic AI in Databricks: lecture, EIA University
+- [Vortex Rope Characterization Using Images](https://ojs.unipamplona.edu.co/index.php/rcta/article/view/158): journal paper, computer vision and fluid mechanics
+- Pumps Working as Turbines: literature review, hydraulic engineering
 
 ## Products
 
-Apps I build and run under Andesprit. Source is private. Each link opens the live app.
+Apps I build and run under Andesprit. The source is private. Each link opens the live app.
 
-- [Dictaria](https://dictaria.andesprit.com/): meeting coach with live transcription and notes. Web, macOS, Windows preview.
-- [Smart Nutrition](https://smart-nutrition.andesprit.com/): food-label analysis and comparisons.
-- [Study Buddy](https://study-buddy.andesprit.com/): turns study material into practice questions.
-- [Book Advisor](https://book-advisor.andesprit.com/): book suggestions from a shelf photo.
-- [Web Editor](https://webeditor.andesprit.com/): record, cut and export video in the browser.
-- [JETBREAK](https://jetbreak.andesprit.com/): multiplayer 2D action game in playtesting.
-- More on the [portfolio](https://lguillermoangaritag.github.io/portfolio/): FairSplit, Day Conductor, Smart Pomodoro, Chord Changes.
+<a href="https://dictaria.andesprit.com/"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/dictaria-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/dictaria-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/dictaria-narrow-dark.svg">
+  <img src="art/pictures/dictaria-narrow-light.svg" width="100%" alt="Dictaria: Private meeting notes, made on your computer. A sheet of meeting notes comes out of a blue envelope.">
+</picture></a>
+
+**[Dictaria](https://dictaria.andesprit.com/)** · Meeting coach with live transcription and notes. Local, unless you choose the cloud. Web, macOS, Windows preview.
+
+<a href="https://chord-changes.andesprit.com/"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/chord-changes-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/chord-changes-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/chord-changes-narrow-dark.svg">
+  <img src="art/pictures/chord-changes-narrow-light.svg" width="100%" alt="Chord Changes: Guitar practice that listens to you. The neck of a guitar with three yellow dots: a G chord.">
+</picture></a>
+
+**[Chord Changes](https://chord-changes.andesprit.com/)** · Play your own guitar or ukulele, and the app hears which notes were right. In the browser.
+
+- [Smart Nutrition](https://smart-nutrition.andesprit.com/): food-label analysis and comparisons
+- [Study Buddy](https://study-buddy.andesprit.com/): study material becomes practice questions
+- [Book Advisor](https://book-advisor.andesprit.com/): book suggestions from a shelf photo
+- [Web Editor](https://webeditor.andesprit.com/): record, cut and export video in the browser
+- [Day Conductor](https://dayconductor.andesprit.com/): finish a task and a tree grows on your farm
+- [FairSplit](https://fair-split.andesprit.com/): bills shared by income
+- [Smart Pomodoro](https://smart-pomodoro.andesprit.com/): a break that grows with your work
+- [JETBREAK](https://jetbreak.andesprit.com/): multiplayer 2D action game, in playtesting
 
 ## Experiments
 
-- [claude-plugins](https://github.com/LGuillermoAngaritaG/claude-plugins): Claude Code plugins for Python workflows, diagrams and writing checks.
-- [scraping_listings](https://github.com/LGuillermoAngaritaG/scraping_listings): YAML-configured Scrapy and Playwright scrapers.
+- [claude-plugins](https://github.com/LGuillermoAngaritaG/claude-plugins): Claude Code plugins for Python workflows, diagrams and writing checks
+- [scraping_listings](https://github.com/LGuillermoAngaritaG/scraping_listings): Scrapy and Playwright scrapers, configured in YAML
+- [Open Portfolio](https://github.com/Andesprit/open-portfolio): a portfolio site from one text file, MIT
+- [Mi Novena](https://lguillermoangaritag.github.io/novena-de-aguinaldos/): the Colombian Christmas novena
+
+<a href="mailto:guillermo.angarita.gutierrez@gmail.com"><picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="art/pictures/write-wide-dark.svg">
+  <source media="(min-width: 1012px)" srcset="art/pictures/write-wide-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pictures/write-narrow-dark.svg">
+  <img src="art/pictures/write-narrow-light.svg" width="100%" alt="Write to me. In English or Spanish.">
+</picture></a>
+
+[guillermo.angarita.gutierrez@gmail.com](mailto:guillermo.angarita.gutierrez@gmail.com)
