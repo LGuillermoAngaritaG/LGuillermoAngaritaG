@@ -81,7 +81,7 @@ Apps I build and run under Andesprit. The source is private. Each link opens the
 
 - [claude-plugins](https://github.com/LGuillermoAngaritaG/claude-plugins): Claude Code plugins for Python workflows, diagrams and writing checks
 - [scraping_listings](https://github.com/LGuillermoAngaritaG/scraping_listings): Scrapy and Playwright scrapers, configured in YAML
-- [Open Portfolio](https://github.com/Andesprit/open-portfolio): a portfolio site from one text file, MIT
+- [Open Portfolio](https://github.com/Andesprit/open-portfolio): one text file becomes a whole site, in four designs, MIT
 - [Mi Novena](https://lguillermoangaritag.github.io/novena-de-aguinaldos/): the Colombian Christmas novena
 
 <a href="mailto:guillermo.angarita.gutierrez@gmail.com"><picture>
